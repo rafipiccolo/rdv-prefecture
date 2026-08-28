@@ -32,3 +32,7 @@ Permet de surveiller le site de la prefecture afin de savoir quand un rdv aparai
     La durée et l'action effectuée peuvent facilement être modifiée directement dans le fichier server.js
 
 Bon courage à tous les étrangers !
+
+## Ressources similaires
+
+- [Perfecture](https://perfecture.fr) : alertes quand un créneau de RDV préfecture se libère
